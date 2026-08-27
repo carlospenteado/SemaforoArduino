@@ -1,6 +1,3 @@
-# SemaforoArduino
-Projeto acadêmico de semáforos com Arduino - Desenvolvimento de Sistemas ETEC de Jaú  / 2026
-
 # 🚦 Sistema de Semáforos com Arduino
 
 Projeto acadêmico desenvolvido durante o curso de **Desenvolvimento de Sistemas da ETEC de Jaú**, utilizando a plataforma **Arduino** e linguagem **C++**.
@@ -42,7 +39,7 @@ O circuito foi desenvolvido e testado utilizando o simulador
 
 ### Circuito em funcionamento
 
-![Simulação do semáforo no Tinkercad](imagens/semaforo.png)
+![Simulação do semáforo no Tinkercad](/semaforo.png)
 
 ## 🔌 Componentes utilizados
 
