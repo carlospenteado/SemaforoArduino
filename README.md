@@ -42,7 +42,7 @@ O circuito foi desenvolvido e testado utilizando o simulador
 
 ### Circuito em funcionamento
 
-![Simulação do semáforo no Tinkercad](imagens/semaforo.png)
+![Simulação do semáforo no Tinkercad](/semaforo.png)
 
 ## 🔌 Componentes utilizados
 
