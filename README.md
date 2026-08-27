@@ -1,6 +1,6 @@
 # 🚦 Sistema de Semáforos com Arduino
 
-Projeto acadêmico desenvolvido durante o curso de **Desenvolvimento de Sistemas da ETEC de Jaú**, utilizando a plataforma **Arduino** e linguagem **C++**.
+Projeto acadêmico desenvolvido durante o curso de **Desenvolvimento de Sistemas da ETEC de Jaú/2026**, utilizando a plataforma **Arduino** e linguagem **C++**.
 
 ## 📚 Sobre o projeto
 
@@ -74,7 +74,7 @@ O circuito foi desenvolvido e testado utilizando o simulador
 
 ## 🎓 Finalidade
 
-Este projeto foi desenvolvido como atividade prática para aplicação dos conhecimentos adquiridos no curso de **Desenvolvimento de Sistemas da ETEC de Jaú**.
+Este projeto foi desenvolvido como atividade prática para aplicação dos conhecimentos adquiridos no curso de **Desenvolvimento de Sistemas da ETEC de Jaú/2026**.
 
 O objetivo principal é exercitar:
 
