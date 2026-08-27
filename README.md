@@ -91,13 +91,7 @@ O objetivo principal é exercitar:
 
 ## 👨‍💻 Autor
 
-**Carlos De Camargo**
+Carlos de Camargo Penteado Neto
 
-Projeto acadêmico — **ETEC de Jaú**
-
----
-
-## 📄 Licença
-
-Projeto desenvolvido para fins educacionais.
+[https://www.linkedin.com/in/carlos-de-camargo-penteado-neto-83974430]
 
