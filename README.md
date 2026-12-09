@@ -1,8 +1,8 @@
-# 🚦 Sistema de Semáforos com Arduino
+# Sistema de Semáforos com Arduino
 
 Projeto acadêmico desenvolvido durante o curso de **Desenvolvimento de Sistemas da ETEC de Jaú/2026**, utilizando a plataforma **Arduino** e linguagem **C++**.
 
-## 📚 Sobre o projeto
+## Sobre o projeto
 
 O projeto consiste na criação de um sistema de controle para um cruzamento utilizando:
 
@@ -14,7 +14,7 @@ O projeto consiste na criação de um sistema de controle para um cruzamento uti
 
 O sistema foi desenvolvido com o objetivo de praticar conceitos básicos de programação, lógica de programação e controle de componentes eletrônicos através do Arduino.
 
-## 🚦 Funcionamento
+## Funcionamento
 
 A sequência programada é:
 
@@ -32,7 +32,7 @@ A sequência programada é:
 
 A inicialização em vermelho foi utilizada como medida de segurança para evitar que o sistema comece imediatamente com uma via liberada.
 
-## 🖥️ Simulação no Tinkercad
+## Simulação no Tinkercad
 
 O circuito foi desenvolvido e testado utilizando o simulador
 [Tinkercad](https://www.tinkercad.com/).
@@ -41,7 +41,7 @@ O circuito foi desenvolvido e testado utilizando o simulador
 
 ![Simulação do semáforo no Tinkercad](/semaforo.png)
 
-## 🔌 Componentes utilizados
+## Componentes utilizados
 
 * 1 Arduino
 * 6 LEDs para os semáforos dos veículos
@@ -51,7 +51,7 @@ O circuito foi desenvolvido e testado utilizando o simulador
 * Jumpers
 * Cabo USB
 
-## 📌 Mapeamento dos pinos
+## Mapeamento dos pinos
 
 | Componente        | Pino Arduino |
 | ----------------- | -----------: |
@@ -64,7 +64,7 @@ O circuito foi desenvolvido e testado utilizando o simulador
 | Vermelho Pedestre |            9 |
 | Verde Pedestre    |            8 |
 
-## 💻 Tecnologias utilizadas
+## Tecnologias utilizadas
 
 * Arduino
 * C++
@@ -72,7 +72,7 @@ O circuito foi desenvolvido e testado utilizando o simulador
 * Git
 * GitHub
 
-## 🎓 Finalidade
+## Finalidade
 
 Este projeto foi desenvolvido como atividade prática para aplicação dos conhecimentos adquiridos no curso de **Desenvolvimento de Sistemas da ETEC de Jaú/2026**.
 
@@ -86,7 +86,7 @@ O objetivo principal é exercitar:
 * Organização de código;
 * Versionamento utilizando Git e GitHub.
 
-## 👨‍💻 Autor
+## Autor
 
 Carlos de Camargo Penteado Neto
 
